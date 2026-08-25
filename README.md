@@ -121,6 +121,7 @@ python injector.py single --pax-id PAX-1001
 python injector.py storm --count 12
 ```
 
+
 ## Key endpoints
 
 | Method | Path                          | Purpose                                  |
@@ -148,7 +149,7 @@ compliance auto-execution, forced escalation under a strict policy,
 ripple-effect presence, and schema rejection of a malformed disruption
 status.
 
-## Notes / what's intentionally simplified for the hackathon timeline
+## What's intentionally simplified for the hackathon timeline
 
 - State is in-memory (per the build prompt: swap for Postgres if you have
   time; Redis pub/sub only if you need true multi-process fan-out).
