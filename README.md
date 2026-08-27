@@ -1,5 +1,6 @@
 # Autonomous Travel Concierge
 
+
 A hackathon prototype: an agent that detects a flight disruption the moment
 it happens, autonomously rebooks the flight, adjusts the hotel and rental
 car, and notifies the card member — no manual action required.
